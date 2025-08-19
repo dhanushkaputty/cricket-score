@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cricket Scoreboard</title>
+     <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🏏 Cricket Scoreboard</h1>
+
+        <div class="scoreboard">
+            <h2>Team Score: <span id="team-score">0/0</span></h2>
+            <h3>Overs: <span id="overs">0.0</span></h3>
+            <h3>Rahul: <span id="rahul-score">0*</span></h3>
+            <h3>Rohit: <span id="rohit-score">0</span></h3>
+        </div>
+
+        <div class="buttons">
+            <h3>Runs</h3>
+            <button onclick="addRun(1)">1</button>
+            <button onclick="addRun(2)">2</button>
+            <button onclick="addRun(3)">3</button>
+            <button onclick="addRun(4)">4</button>
+            <button onclick="addRun(6)">6</button>
+
+            <h3>Extras & Events</h3>
+            <button onclick="addWicket()">Wicket</button>
+            <button onclick="addLBW()">LBW</button>
+            <button onclick="addWide()">Wide</button>
+            <button onclick="addFreeHit()">Free Hit</button>
+            <button onclick="addNoBall()">No Ball</button>
+            <button onclick="addBye()">Bye</button>
+            <button onclick="addLegBye()">Leg Bye</button>
+
+            <h3>Controls</h3>
+            <button onclick="switchStriker()">Switch Striker</button>
+            <button onclick="resetGame()">Reset</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
